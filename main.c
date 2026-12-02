@@ -67,7 +67,7 @@ int main(int argc, char *argv[])
             return -1;
         }
         //printf("DEBUG: j=%d, Left=%d, Op='%c', Right=%d\n", j, Left, Operator, Right);
-        if (!Calculate(Left, Operator, Right, &Results[j]))
+        if (Calculate(Left, Operator, Right, &Results[j]) != 1)
         {
             printf("\nERROR: Ошибка вычисления\n");
             free(Results);
